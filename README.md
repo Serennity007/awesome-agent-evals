@@ -10,7 +10,7 @@ Agent evaluation is three separate problems: a benchmark defines what to measure
 
 Every entry is a public project or open benchmark. Star counts are a popularity snapshot from 2026-12-26, not an endorsement. Prefer benchmarks whose environments you can actually run and whose grading code you can inspect.
 
-**Snapshot 2026-12-26** · **41 entries** · **6 sections** · **40 GitHub repositories**
+**Snapshot 2026-12-26** · **42 entries** · **6 sections** · **41 GitHub repositories**
 
 ## Pick by constraint
 
@@ -128,6 +128,7 @@ Telemetry platforms for inspecting prompts, tool calls, latency, token cost and 
 | [LangWatch](https://github.com/langwatch/langwatch) | Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic. | 5.1k |
 | [Agenta](https://github.com/Agenta-AI/agenta) | Workspace for building and operating LLM agents with prompt management, evaluation and observability. | 5.0k |
 | [OpenInference](https://github.com/Arize-ai/openinference) | OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications. | 1.4k |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | Compare reported signals at matching steps across n8n missions; offline replay uses fixed inputs and does not attest the provider usage. | 0 |
 
 ## Runnable agent baselines
 

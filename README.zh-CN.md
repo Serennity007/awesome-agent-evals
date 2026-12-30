@@ -10,7 +10,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 
 只收录公开项目或开放基准。Star 数是 2026-12-26 的热度快照，不代表推荐强度。优先选择你能真正运行环境、也能读到评分代码的基准。
 
-**快照日期 2026-12-26** · **41 个条目** · **6 个分节** · **40 个 GitHub 仓库**
+**快照日期 2026-12-26** · **42 个条目** · **6 个分节** · **41 个 GitHub 仓库**
 
 ## 按约束选型
 
@@ -128,6 +128,7 @@ Agent 评测是三个独立问题：基准决定测什么，评测框架让运�
 | [LangWatch](https://github.com/langwatch/langwatch) | 面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。 | 5.1k |
 | [Agenta](https://github.com/Agenta-AI/agenta) | 用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。 | 5.0k |
 | [OpenInference](https://github.com/Arize-ai/openinference) | 面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。 | 1.4k |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | 比较两次 n8n 任务中对应步骤的观测值；离线回放使用固定输入，不能独立证明供应商实际用量。 | 0 |
 
 ## 可运行的 Agent 基线
 

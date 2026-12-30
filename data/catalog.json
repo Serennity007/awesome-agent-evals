@@ -120,7 +120,8 @@
         {"name": "Helicone", "type": "observability", "url": "https://github.com/Helicone/helicone", "stars": 6334, "desc_en": "LLM observability and gateway layer: one-line proxy or async logging for requests, cost, latency and evaluations.", "desc_zh": "LLM 可观测性与网关层：通过代理或异步日志采集请求、成本、延迟和评测。"},
         {"name": "LangWatch", "type": "observability", "url": "https://github.com/langwatch/langwatch", "stars": 5105, "desc_en": "Open-source agent observability and evaluation for platform teams: trace, test, route and govern agent traffic.", "desc_zh": "面向平台团队的开源 Agent 可观测性与评测：追踪、测试、路由和治理 Agent 流量。"},
         {"name": "Agenta", "type": "observability", "url": "https://github.com/Agenta-AI/agenta", "stars": 5015, "desc_en": "Workspace for building and operating LLM agents with prompt management, evaluation and observability.", "desc_zh": "用于构建和运营 LLM Agent 的工作台，包含 prompt 管理、评测与可观测性。"},
-        {"name": "OpenInference", "type": "observability", "url": "https://github.com/Arize-ai/openinference", "stars": 1383, "desc_en": "OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications.", "desc_zh": "面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。"}
+        {"name": "OpenInference", "type": "observability", "url": "https://github.com/Arize-ai/openinference", "stars": 1383, "desc_en": "OpenTelemetry instrumentation specs and Python/JS packages for tracing LLM, RAG and agent applications.", "desc_zh": "面向 LLM、RAG 与 Agent 应用的 OpenTelemetry 埋点规范及 Python/JS 包。"},
+        {"name": "NeoMundi n8n connector", "type": "observability", "url": "https://github.com/neomundi-io/n8n-nodes-neomundi", "stars": 0, "desc_en": "Compare reported signals at matching steps across n8n missions; offline replay uses fixed inputs and does not attest the provider usage.", "desc_zh": "比较两次 n8n 任务中对应步骤的观测值；离线回放使用固定输入，不能独立证明供应商实际用量。"}
       ]
     },
     {
